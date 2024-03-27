@@ -1,4 +1,5 @@
 
+from credentials import openai_api_key
 import os, openai
 from PyPDF2 import PdfReader
 import warnings
@@ -10,8 +11,6 @@ from langchain_openai import ChatOpenAI
 from langchain_community.vectorstores import FAISS
 from langchain_openai import ChatOpenAI, OpenAIEmbeddings
 
-#provide key
-openai_api_key = ""
 # if openai_api_key == '':
 #     try:
 #         openai_api_key = os.environ['openai_api_key']
